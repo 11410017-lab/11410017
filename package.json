@@ -1,0 +1,9 @@
+{
+  "name": "andrew-30-day-english-challenge",
+  "version": "1.0.0",
+  "description": "30天英語挑戰",
+  "main": "login.html",
+  "scripts": {
+    "dev": "powershell -ExecutionPolicy Bypass -File start-server.ps1"
+  }
+}
